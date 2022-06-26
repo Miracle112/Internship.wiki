@@ -3,6 +3,7 @@
 ___
 
 ## Модуль авторизации
+[Модуль](https://github.com/Miracle112/Internship/blob/master/src/main/java/com/example/internship/AuthorizationController.java)
 ___
 ## Модуль регистрации
 ___
