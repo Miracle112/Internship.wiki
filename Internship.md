@@ -1,8 +1,13 @@
-# Учёт отдела кадров по Пензенской области
+Учёт отдела кадров по Пензенской области
 Проект представляет собой приложение, которое позволяет пользователю находить свободные вакансии по определённое профессии, а также организациям создавать вакансии. Вся программа разбита на несколько модулей, имеющих свои особенности.
 ___
-
+# Еще что-нибудь
+# Интеграции
+# Модули
 ## Модуль авторизации
+### Диаграмма
+** ТД
+** Тд
 ___
 ## Модуль регистрации
 ___
@@ -11,5 +16,8 @@ ___
 ## Модуль администратора
 ___
 ## Модуль начальника отдела кадров
-Данный модуль реализован двумя классами: [Accounting](https://github.com/Miracle112/Internship/blob/master/src/main/java/com/example/internship/AccountingController.java) (который представляет собой главное окно начальника отдела кадров) и [AddVacancy](https://github.com/Miracle112/Internship/blob/master/src/main/java/com/example/internship/AddVacancyController.java) (который представляет собой окно для добавления вакансии.
+Данный модуль реализован двумя классами: [Accounting]
+(https://github.com/Miracle112/Internship/blob/master/src/main/java/com/example/internship/AccountingController.java) (который представляет собой главное окно начальника отдела кадров) и [AddVacancy](https://github.com/Miracle112/Internship/blob/master/src/main/java/com/example/internship/AddVacancyController.java) (который представляет собой окно для добавления вакансии.
+
+
 
