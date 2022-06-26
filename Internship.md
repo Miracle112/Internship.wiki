@@ -10,4 +10,5 @@ ___
 ## Модуль администратора
 ___
 ## Модуль начальника отдела кадров
+https://github.com/Miracle112/Internship/blob/master/src/main/java/com/example/internship/AccountingController.java
 
